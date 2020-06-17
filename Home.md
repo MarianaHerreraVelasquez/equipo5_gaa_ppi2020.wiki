@@ -13,4 +13,4 @@ Los desarrolladores del proyecto son:
 * Jorge Enrique Grisales: Administrador.
 * Mariana Herrera Velasquez: Desarolladora.
 * Mateo Guillen ALcaraz: Administrador.
-* Miguel Tamayo Mejía: Desarrolador.
+* Miguel Tamayo Mejía: Desarrollador.
