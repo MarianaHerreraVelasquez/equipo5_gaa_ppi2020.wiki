@@ -1,1 +1,0 @@
-![](blob:https://web.whatsapp.com/dc38faa7-d354-4033-b485-950b7fbea86c)
