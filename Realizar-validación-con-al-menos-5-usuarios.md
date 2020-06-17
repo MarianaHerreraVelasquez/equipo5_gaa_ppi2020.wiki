@@ -11,5 +11,5 @@
 ###  "Que bueno que estén en construcción de este tipo de alternativas. En realidad me parece un servicio totalmente esencial para el día de hoy, especialmente mediante la crisis que presenciamos, se le atribuye mas servicios de esta índole..."
 
 # Docente: 
-### Tras una espera extensa para la toma de pedidos, este concibe una mejora innegab
+### Tras una espera extensa para la toma de pedidos, este concibe una mejora innegable.
 
