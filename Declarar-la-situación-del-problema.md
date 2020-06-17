@@ -1,1 +1,1 @@
-ervvr
+Poca eficacia del personal de restaurantes tradicional frente a la toma de pedidos y entregas al público, llevando a consecuencias de mínimo interés en cuanto a la imagen y elección del establecimiento.
