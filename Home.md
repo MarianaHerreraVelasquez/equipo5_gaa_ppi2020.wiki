@@ -2,4 +2,12 @@
 
 **_##"Ahorra tiempo, ahorra dinero"_**
 
-Es proyecto para establecimientos de comida, que ofrece
+Es un proyecto para establecimientos de comida, que ofrece agilidad y ligereza en la estructura sistemática de los pedidos y entregas de los restaurantes.
+
+Nuestra competencia directa es:
+* Rappi
+* Uber Eats
+* Domicilios.com
+
+Los desabolladores del proyecto son:
+*  
