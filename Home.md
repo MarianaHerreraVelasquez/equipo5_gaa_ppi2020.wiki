@@ -1,3 +1,3 @@
-![](https://lh3.googleusercontent.com/hGQE5nBKRvPvZq7DCm9noOusv9DO1hdkY6-CuKkTHYNA9yy7nXLRIApcAx1XPxsVhfMxsg=s151)
+![](https://web.whatsapp.com/48f1e643-fd22-42d6-a679-6ce26cdfde2c)
 
 ## "Ahorra tiempo, ahorra dinero"
