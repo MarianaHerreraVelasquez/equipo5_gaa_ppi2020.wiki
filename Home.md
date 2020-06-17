@@ -9,5 +9,8 @@ Nuestra competencia directa es:
 * Uber Eats
 * Domicilios.com
 
-Los desabolladores del proyecto son:
-*  
+Los desarrolladores del proyecto son:
+* Jorge Enrique Grisales: Administrador.
+* Mariana Herrera Velasquez: Desarolladora.
+* Mateo Guillen ALcaraz: Administrador.
+* Miguel Tamayo Mejía: Desarrolador.
