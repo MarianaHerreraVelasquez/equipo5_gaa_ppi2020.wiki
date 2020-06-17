@@ -1,1 +1,1 @@
-!["Ahorra tiempo, ahorra dinero."](475f8c07-045c-4426-a536-6187adc1bc53)
+![](blob:https://web.whatsapp.com/1076bd5b-e772-48c9-8625-7afa8df3d5a1)
