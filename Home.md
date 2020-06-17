@@ -10,7 +10,7 @@ Es un proyecto para establecimientos de comida, que ofrece agilidad y ligereza e
 * Domicilios.com
 
 **Los desarrolladores del proyecto son:**
-* Jorge Enrique Grisales: Administrador.
-* Mariana Herrera Velasquez: Desarolladora.
-* Mateo Guillen ALcaraz: Administrador.
-* Miguel Tamayo Mejía: Desarrollador.
+* Jorge Enrique Grisales: **Administrador.**
+* Mariana Herrera Velasquez: **Desarolladora.**
+* Mateo Guillen ALcaraz: **Administrador.**
+* Miguel Tamayo Mejía: **Desarrollador.**
