@@ -1,3 +1,3 @@
 # **_Diagrama de Ishikawa_**
 
-![](blob:https://web.whatsapp.com/192eae62-269b-41cd-a7cd-471685bf7848)
+https://user-images.githubusercontent.com/66391454/85067822-ee455580-b176-11ea-8545-894fc196db44.png
