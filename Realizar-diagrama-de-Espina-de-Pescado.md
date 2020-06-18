@@ -1,1 +1,1 @@
-![](https://lh3.googleusercontent.com/PNWs2dG3qrUPGoLaTxdcCUETAP_c_GwK2J-7CtdIOTSLOxfksoPix9GNUBasO9O5m4t7=s125)
+![](blob:https://web.whatsapp.com/5aa8feb8-9baf-4169-8996-c8ab3576d737)
