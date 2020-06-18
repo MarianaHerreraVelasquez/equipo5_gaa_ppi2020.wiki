@@ -1,1 +1,1 @@
-![](blob:https://web.whatsapp.com/5aa8feb8-9baf-4169-8996-c8ab3576d737)
+![](https://web.whatsapp.com/5aa8feb8-9baf-4169-8996-c8ab3576d737)
