@@ -1,4 +1,4 @@
-![](https://lh3.googleusercontent.com/0y8b4g8-hLhtv2j47B5w4BVrjTKyanQMrPWwI_swFIxc9jUDGv_gnIBXBBOr-NMzLkW6Yg=s102)
+![](blob:https://web.whatsapp.com/0cc362f4-1f59-4d2d-8038-59c21e91585b)
 
 **_"Ahorra tiempo, ahorra dinero"_**
 
