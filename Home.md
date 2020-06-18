@@ -1,6 +1,6 @@
 
-![image](https://user-images.githubusercontent.com/66391454/85068463-12556680-b178-11ea-82a0-264c5979ea08.png)
 
+![image](https://user-images.githubusercontent.com/66391454/85068519-2ac58100-b178-11ea-946d-3b33888a02ba.png)
 
 **_"Ahorra tiempo, ahorra dinero"_**
 
