@@ -1,9 +1,6 @@
 # •Personas que usaran el sistema
 
-## Usuarios: 
-Los clientes que acuden al uso del sistema experimentaran una mayor comodidad al momento de hacer el pedido.
-## Administradores del sistema: 
-Encargados del correcto funcionamiento del sistema, brindando ejecución, mantenimiento, operación y seguro del aplicativo web. (Los meseros, administradores, operadores, despachadores, gerentes del restaurante).
+https://github.com/MarianaHerreraVelasquez/equipo5_gaa_ppi2020/blob/master/WhatsApp%20Image%202020-06-22%20at%209.40.43%20PM.jpeg
 
 # •Personas interesadas en el sistema:
 
