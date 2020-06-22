@@ -1,11 +1,3 @@
-| # •Personas que usaran el sistema |
-| --- | --- |
-| ## Usuarios: | Los clientes que acuden al uso del sistema experimentaran una mayor comodidad al momento de hacer el pedido. |
-| ## Administradores del sistema:  | Encargados del correcto funcionamiento del sistema, brindando ejecución, mantenimiento, operación y seguro del aplicativo web. (Los meseros, administradores, operadores, despachadores, gerentes del restaurante). |
-
-
-
-
 # •Personas que usaran el sistema
 
 ## Usuarios: 
