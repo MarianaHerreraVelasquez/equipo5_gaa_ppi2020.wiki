@@ -1,6 +1,6 @@
 # •Personas que usaran el sistema
 
-https://github.com/MarianaHerreraVelasquez/equipo5_gaa_ppi2020/blob/master/WhatsApp%20Image%202020-06-22%20at%209.40.43%20PM.jpeg
+https://github.com/MarianaHerreraVelasquez/equipo5_gaa_ppi2020/blob/master/WhatsApp%20Image%202020-06-22%20at%209.40.43%20PM.jpg
 
 # •Personas interesadas en el sistema:
 
