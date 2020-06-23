@@ -5,7 +5,7 @@
 * Usuarios
 * Administradores del sistema
 
-**_Personas interesadas en el sistema:_ **
+**_Personas interesadas en el sistema:_**
 
 * Usuario
 * Gerencia
