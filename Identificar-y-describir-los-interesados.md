@@ -1,4 +1,25 @@
-# •Personas interesadas en el sistema:
+# *Identificación de los interesados:
+
+•Personas que usaran el sistema
+
+Usuarios
+Administradores del sistema
+
+•Personas interesadas en el sistema: 
+
+Usuario
+Gerencia
+Competencia
+
+•Entidades:
+
+Gubernamentales
+Instituciones
+Comités
+Áreas
+
+
+# •Descripción de los interesados:
 
 ![](https://github.com/MarianaHerreraVelasquez/equipo5_gaa_ppi2020/blob/master/e392ac1a-d89d-4972-85b4-4106e8177219.jpg)
 
