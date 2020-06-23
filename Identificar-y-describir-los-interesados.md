@@ -1,17 +1,17 @@
 # **_Identificación de los interesados:_**
 
-_Personas que usaran el sistema_
+**_Personas que usaran el sistema_**
 
 * Usuarios
 * Administradores del sistema
 
-_Personas interesadas en el sistema:_ 
+**_Personas interesadas en el sistema:_ **
 
 * Usuario
 * Gerencia
 * Competencia
 
-_Entidades:_
+**_Entidades:_**
 
 * Gubernamentales
 * Instituciones
