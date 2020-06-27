@@ -8,20 +8,30 @@
 
 **R/=** "Sumamente útil para los restaurantes tradicionales."
 
-Firma: ![](https://lh3.googleusercontent.com/7jOPCi4PKKRf_FUbNobo6Us-IVg0asitRcf4m-ST5djIWkGd1DlHESp969269Pbz1GriGg=s170)
+**Firma:** ![](https://lh3.googleusercontent.com/7jOPCi4PKKRf_FUbNobo6Us-IVg0asitRcf4m-ST5djIWkGd1DlHESp969269Pbz1GriGg=s170)
 
 ## Liliana Alcaraz: _Publicitaria._
 
 **_¿Por que es importante y útil la idea del proyecto?_**
 
-**R/=** "Es un servicio excelente para todo tipo de restaurante. Contribuye con la ligereza de los pedidos y soslaya molestias e inconformidades por parte del cliente." **_LiliAlcaraz._**
+**R/=** "Es un servicio excelente para todo tipo de restaurante. Contribuye con la ligereza de los pedidos y soslaya molestias e inconformidades por parte del cliente."
+
+**_¿Cual es el publico objetivo?_**
+
+**R/=** "
 
 ## Juan Carlos Herrera Jaramillo: _Coordinador de Eventos y Emergencias._
 
 **_¿Por que es importante y útil la idea del proyecto?_**
 
 **R/=** "En este tiempo de pandemia se esta trabajando todo virtualmente, los pedidos y entregas inclusive. Ya esto constaría del tiempo que demore el transportador en hacer la entrega; porque todo el comercio se esta moviendo así, virtualmente."
-**_JuanC._**
+
+**_¿Cual es el publico objetivo?_**
+
+**R/=** "Para toda actividad económica que genere distribución o consumo de alimentos."
+
+**Firma:** ![](https://i.ibb.co/whDRKcz/Firma.png)
+
 
 ## Jose Oriel Tamayo: _Retirado._
 
