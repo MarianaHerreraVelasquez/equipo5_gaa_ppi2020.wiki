@@ -2,7 +2,13 @@
 
 **_¿Por que es importante y útil la idea del proyecto?_**
 
-**R/=** "El hecho de conducir un mejor manejo en los establecimientos de comida, porta fiabilidad al usuario; alimentándolo no solo de comida, sino también de innovación. Es sumamente importante para todo tipo de restaurantes, ya que brinda mejor calidad y experiencia al publico." **_Sr.German._**
+**R/=** "El hecho de conducir un mejor manejo en los establecimientos de comida, porta fiabilidad al usuario; alimentándolo no solo de comida, sino también de innovación. Es sumamente importante para todo tipo de restaurantes, ya que brinda mejor calidad y experiencia al publico."
+
+**_¿Cual es el publico objetivo?_**
+
+**R/=** "Sumamente útil para los restaurantes tradicionales."
+
+Firma: ![](https://mail.google.com/mail/u/0?ui=2&ik=753a7a41f4&attid=0.1&permmsgid=msg-f:1670685433322775478&th=172f778cc89fa3b6&view=att&disp=safe&realattid=172f7784c447405cd361)
 
 ## Liliana Alcaraz: _Publicitaria._
 
