@@ -45,5 +45,8 @@
 * **_¿Por que es importante y útil la idea del proyecto?_**
 
 **R/=** "Tras una espera extensa para la toma de pedidos, este concibe una mejora innegable. Los restaurantes en su auge de pedidos y entregas, necesitan la agilidad que brinda este servicio, al igual que el publico, para su mayor comodidad.
-**_CorreaJuan._**
+
+* **_¿Cual es el publico objetivo?_**
+
+**R/=** "Consumidores y restaurantes."
 
