@@ -50,5 +50,5 @@
 
 **R/=** "Consumidores y restaurantes."
 
-* **Firma:** ![](https://i.ibb.co/zmF3j9f/Firma-Correa-Juan.jpg)
+* **Firma:** ![](https://lh3.googleusercontent.com/a3e-T1Gm7CP44SgHbX6NcVqCzU-deP7AJeAOs2RVziFdXP_s1CnuUoGc7AcJ9VHXhAJM=s170)
 
