@@ -8,7 +8,7 @@
 
 **R/=** "Sumamente útil para los restaurantes tradicionales."
 
-Firma: ![](https://mail.google.com/mail/u/0?ui=2&ik=753a7a41f4&attid=0.1&permmsgid=msg-f:1670685433322775478&th=172f778cc89fa3b6&view=att&disp=safe&realattid=172f7784c447405cd361)
+Firma: ![](https://lh3.googleusercontent.com/7jOPCi4PKKRf_FUbNobo6Us-IVg0asitRcf4m-ST5djIWkGd1DlHESp969269Pbz1GriGg=s170)
 
 ## Liliana Alcaraz: _Publicitaria._
 
