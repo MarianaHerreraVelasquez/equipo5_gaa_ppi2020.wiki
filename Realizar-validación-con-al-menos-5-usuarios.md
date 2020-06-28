@@ -18,7 +18,9 @@
 
 * **_¿Cual es el publico objetivo?_**
 
-**R/=** "
+**R/=** "Considero que el público objetivo serían todas las personas, ya que para todos nos serviría esta aplicación,para reducir más el tiempo de entrega y todos, la única dificultad que habría sería para las personas que no sepan utilizar la tecnología bien, pero se aprenderia y también se convertiría en un cliente"
+
+* **Firma:**  ![](https://i.ibb.co/S39qt1z/Firma-Liliana.jpg)
 
 ## Juan Carlos Herrera Jaramillo: _Coordinador de Eventos y Emergencias._
 
