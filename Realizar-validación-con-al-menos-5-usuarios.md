@@ -35,7 +35,7 @@
 * **Firma:** ![](https://i.ibb.co/whDRKcz/Firma.png)
 
 
-## Diego Mauricio Tamayo: _Retirado._
+## Diego Mauricio Tamayo: _Docente._
 
 * **_¿Por que es importante y útil la idea del proyecto?_**
 
