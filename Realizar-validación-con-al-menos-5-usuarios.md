@@ -35,12 +35,18 @@
 * **Firma:** ![](https://i.ibb.co/whDRKcz/Firma.png)
 
 
-## Jose Oriel Tamayo: _Retirado._
+## Diego Mauricio Tamayo: _Retirado._
 
 * **_¿Por que es importante y útil la idea del proyecto?_**
 
 **R/=** "Que bueno que estén en construcción de este tipo de alternativas. En realidad me parece un servicio totalmente esencial para el día de hoy, especialmente mediante la crisis que presenciamos, se le atribuye mas servicios de esta índole..."
-**_OrielTamayoMejia._**
+
+* **_¿Cual es el publico objetivo?_**
+
+**R/=**
+
+* **Firma:**  ![](https://lh3.googleusercontent.com/00cQVt4u8ybHTgObUW874jeNC1YYvXl6JRC2_gioJSnaZTyDgqrtPakHpSZ9Mat91iJ09g=s118)
+
 
 ## Juan Correa: _Desarrollador de Software._ 
 
