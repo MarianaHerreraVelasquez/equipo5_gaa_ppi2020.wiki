@@ -43,7 +43,7 @@
 
 * **_¿Cual es el publico objetivo?_**
 
-**R/=**
+**R/=** "Para todo tipo de establecimiento proveedor de servicio de comida."
 
 * **Firma:**  ![](https://lh3.googleusercontent.com/00cQVt4u8ybHTgObUW874jeNC1YYvXl6JRC2_gioJSnaZTyDgqrtPakHpSZ9Mat91iJ09g=s118)
 
