@@ -1,3 +1,3 @@
 # **_Tablero de Visión_**
 
-![](https://i.ibb.co/VDTkcvS/Whats-App-Image-2020-06-23-at-3-02-58-AM.jpg)
+![](https://i.ibb.co/s9kP4kn/Whats-App-Image-2020-07-01-at-8-59-46-PM.jpg)
