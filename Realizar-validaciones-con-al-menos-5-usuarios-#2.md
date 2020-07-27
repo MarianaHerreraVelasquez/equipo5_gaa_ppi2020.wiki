@@ -1,4 +1,4 @@
-![](https://i.ibb.co/d0g3nLP/Captura-de-pantalla-51.png)
+![](https://i.ibb.co/ZgQ462x/Captura-de-pantalla-52.png)
 
 ![](https://i.ibb.co/P6mGTKG/Whats-App-Image-2020-07-27-at-12-00-02-AM-1.jpg)
 
