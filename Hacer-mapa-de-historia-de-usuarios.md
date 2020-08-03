@@ -1,1 +1,1 @@
-![](https://i.ibb.co/tZxr3DN/Captura-de-pantalla-54.png)
+![](https://i.ibb.co/K0j4TsL/Captura-de-pantalla-71.png)
