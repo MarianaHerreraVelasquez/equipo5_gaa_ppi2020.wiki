@@ -6,7 +6,7 @@
 
 ![](https://i.ibb.co/ChFKq7n/Captura-de-pantalla-58.png)
 
-![](https://i.ibb.co/wNHhYrS/Captura-de-pantalla-59.png)
+![](https://i.ibb.co/sm6z5Cy/Captura-de-pantalla-76.png)
 
 ![](https://i.ibb.co/rfXgJPH/Captura-de-pantalla-60.png)
 
