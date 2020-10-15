@@ -1,5 +1,4 @@
-
-![image](https://user-images.githubusercontent.com/66391454/85068519-2ac58100-b178-11ea-946d-3b33888a02ba.png)
+![](https://i.ibb.co/YZxvY1f/Whats-App-Image-2020-10-15-at-4-16-08-PM.jpg)
 
 **_"Ahorra tiempo, ahorra dinero"_**
 
