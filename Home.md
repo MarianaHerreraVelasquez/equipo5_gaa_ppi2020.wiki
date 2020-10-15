@@ -1,4 +1,4 @@
-![](https://i.ibb.co/Sd7q4fZ/Whats-App-Image-2020-09-17-at-12-27-25-PM.jpg)
+![](https://i.ibb.co/GMbYvLr/Whats-App-Image-2020-09-17-at-12-27-25-PM-1.jpg)
 
 **_"Ahorra tiempo, ahorra dinero"_**
 
