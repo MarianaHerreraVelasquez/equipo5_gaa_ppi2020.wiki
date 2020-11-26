@@ -1,4 +1,4 @@
-![](https://i.ibb.co/56j913Y/30edaa53-1822-4dfb-aef2-24e12961b9ca.jpg)
+![](https://i.ibb.co/0yGFr5c/10efac76-80aa-4f43-bd56-e7f2d0192a76-1.jpg)
 
 **_"Ahorra tiempo, ahorra dinero"_**
 
