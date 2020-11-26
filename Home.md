@@ -11,6 +11,6 @@ Es un proyecto para establecimientos de comida, que ofrece agilidad y ligereza e
 
 **Los desarrolladores del proyecto son:**
 * Jorge Enrique Grisales: **Gerente y desarrollador.**
-* Mariana Herrera Velasquez: **Administradora.**
+* Mariana Herrera Velásquez: **Administradora.**
 * Mateo Guillen Alcaraz: **Administrador.**
 * Miguel Tamayo Mejía: **Desarrollador.**
