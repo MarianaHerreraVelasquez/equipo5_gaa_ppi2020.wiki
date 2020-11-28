@@ -2,7 +2,7 @@
 
 ![](https://www.mysql.com/common/logos/logo-mysql-170x115.png)
 
-![](https://i.ibb.co/QYvFsTX/Captura-de-pantalla-217.png)
+![](https://i.ibb.co/PwQ6R3r/Tablas-Base-de-Datos.png)
 
 #  _**Código:**_
 
