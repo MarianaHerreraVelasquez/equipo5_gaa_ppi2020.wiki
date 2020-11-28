@@ -4,7 +4,7 @@
 
 ![](https://i.ibb.co/PwQ6R3r/Tablas-Base-de-Datos.png)
 
-#  _**Código:**_
+#  _**Script:**_
 
 ![](https://i.ibb.co/vQTsPsJ/Captura-de-pantalla-219-1.png)
 
